@@ -1,0 +1,222 @@
+{
+  "appName": "SiteSpeedGuard",
+  "brandName": "SiteSpeed",
+  "brandSuffix": "Guard",
+  "tabs": { "home": "Home", "history": "Records", "settings": "System" },
+  "drawer": { "media": "Photo & Location", "video": "Video Speed Analysis" },
+  "auth": {
+    "login": "Sign In",
+    "loginHint": "Access the site speed monitoring panel",
+    "loginSuccess": "Signed in successfully",
+    "registerHint": "Create your account in a few steps",
+    "register": "Sign Up",
+    "registerSuccess": "Registration complete",
+    "registerSuccessHint": "Your account was created. You can sign in now.",
+    "email": "Email",
+    "emailPlaceholder": "you@company.com",
+    "password": "Password",
+    "passwordPlaceholder": "At least 6 characters",
+    "confirmPassword": "Confirm Password",
+    "confirmPasswordPlaceholder": "Re-enter your password",
+    "noAccount": "No account?",
+    "hasAccount": "Already have an account?",
+    "logout": "Sign Out",
+    "badge": "Site speed monitoring"
+  },
+  "home": {
+    "videoScan": "Video Scan",
+    "manual": "Manual Entry",
+    "recent": "Recent Inspections",
+    "empty": "No records yet.",
+    "emptyHint": "Add your first measurement via video scan or manual entry.",
+    "systemActive": "● System Active / 2026",
+    "systemActiveLabel": "System active · 2026",
+    "openMenu": "Open menu",
+    "welcomeShort": "Welcome to the site speed dashboard",
+    "welcomeTitle": "Welcome to SiteSpeedGuard",
+    "welcomeMessage": "Manage video scans, manual entries, and history from this panel. Open the menu for photo and location.",
+    "welcomeDismiss": "Got it",
+    "totalRecords": "Total Records",
+    "avgSpeed": "Avg. Speed km/h",
+    "fillFields": "Please enter speed and vehicle type.",
+    "saveFailed": "Could not save data.",
+    "deleteTitle": "Delete Record",
+    "deleteConfirm": "This measurement will be permanently deleted. Continue?",
+    "deleteFailed": "Could not delete record.",
+    "editTitle": "Edit Measurement",
+    "newTitle": "New Measurement",
+    "speedPlaceholder": "Speed (km/h)",
+    "vehiclePlaceholder": "Vehicle (e.g. Truck)",
+    "save": "Save to System"
+  },
+  "video": {
+    "title": "Video Speed Analysis",
+    "record": "Record Video",
+    "stop": "Stop Recording",
+    "analyze": "Analyze",
+    "analyzing": "Processing frames…",
+    "analyzingProgress": "Processing frames… {{pct}}%",
+    "analyzingHint": "Keep the phone still; movement during analysis can skew speed.",
+    "ready": "Video saved — you can analyze now",
+    "hint": "3–5 s video · reference {{m}} m",
+    "permission": "Camera permission required"
+  },
+  "result": {
+    "title": "Analysis Report",
+    "method": "Method: {{name}}",
+    "meta": "Confidence: {{confidence}}% · Transit: {{transit}} s · Reference: {{distance}} m",
+    "metaSub": "Estimated speed from video frame difference analysis.",
+    "noPreview": "No preview",
+    "unknown": "Unknown",
+    "lowConfidence": "Low confidence — please measure again."
+  },
+  "map": {
+    "title": "Pick Location",
+    "pickHint": "Search an address or tap the map to move the marker."
+  },
+  "media": {
+    "screenHint": "Site photo and construction site location",
+    "photoSection": "Site photo",
+    "photoSectionHint": "Inspection point image record",
+    "photoInfoTitle": "Photo status",
+    "photoInfoDesc": "Image is stored in Firestore and local database.",
+    "photoSaved": "Site photo on file",
+    "photoEmpty": "No photo taken yet",
+    "locationSection": "Site location",
+    "locationSectionHint": "Enter an address, pick on map, or use GPS",
+    "locationInfoTitle": "Location details",
+    "locationInfoDesc": "Selected point is saved as a map preview image.",
+    "locationValue": "Site location: {{place}}",
+    "locationEmpty": "Location not set yet",
+    "locationCoords": "Site coordinates: {{lat}}, {{lng}}",
+    "mapHint": "Search an address, pick on the map, or use GPS.",
+    "addressLabel": "Address or place name",
+    "addressPlaceholder": "e.g. 10 Main St, Ankara",
+    "addressSearch": "Find Address",
+    "addressRequired": "Please enter an address or place name.",
+    "addressNotFound": "Address not found. Try a more specific query.",
+    "addressFound": "Address shown on the map.",
+    "locationSaveWarn": "Location set; tap save again if cloud sync did not complete.",
+    "mapPick": "Pick on Map",
+    "newPhoto": "Take New Photo",
+    "updatePhoto": "Update Photo",
+    "removePhoto": "Remove Photo",
+    "removePhotoTitle": "Remove photo?",
+    "removePhotoConfirm": "The saved site photo will be deleted. This cannot be undone.",
+    "photoRemoved": "Photo removed",
+    "gpsLocation": "Get GPS Location",
+    "confirmLocation": "Confirm selected location"
+  },
+  "history": {
+    "title": "Safety Archive",
+    "count": "{{count}} Records Found"
+  },
+  "settings": {
+    "language": "Language",
+    "distance": "Reference distance (m)",
+    "distanceHint": "Fixed distance the vehicle crosses in video analysis (meters).",
+    "aboutTitle": "About",
+    "aboutText": "Estimated speed is calculated from video frame motion; results are stored in Firebase and local SQLite.",
+    "localDbCount": "Local SQLite: {{count}} measurement(s) on this device",
+    "appVersion": "SiteSpeedGuard v{{version}}",
+    "welcome": "Welcome shown",
+    "langTr": "Turkish",
+    "langEn": "English"
+  },
+  "permissions": {
+    "cameraTitle": "Camera permission required",
+    "micTitle": "Microphone permission required",
+    "needBoth": "Video recording needs both camera and microphone enabled.",
+    "needMicOnly": "Camera is on; allow microphone for video recording.",
+    "expoGoHint": "With Expo Go, permissions apply to Expo Go—not a separate SiteSpeedGuard install.",
+    "expoGoStepsIos": "Settings → Expo Go → Camera and Microphone → Allow\nThen tap Refresh status below.",
+    "expoGoStepsAndroid": "Settings → Apps → Expo Go → Permissions → Camera and Microphone\nThen tap Refresh status.",
+    "allowCamera": "Request permissions",
+    "refreshStatus": "Refresh status",
+    "openSettings": "Open phone settings"
+  },
+  "errors": {
+    "photoSaveFailed": {
+      "title": "Could not save photo",
+      "body": "Local database or cloud sync did not complete."
+    },
+    "cameraPermission": {
+      "title": "Camera permission required",
+      "body": "Using Expo Go? Open Settings → Expo Go → enable Camera."
+    },
+    "microphonePermission": {
+      "title": "Microphone permission required",
+      "body": "Check microphone permission for video recording."
+    },
+    "cameraUnavailable": {
+      "title": "Camera not ready",
+      "body": "Wait a moment and try again."
+    },
+    "videoRecordFailed": {
+      "title": "Could not save video",
+      "body": "Something went wrong while recording. Try again."
+    },
+    "recordingInProgress": {
+      "title": "Recording in progress",
+      "body": "Stop the current recording first."
+    },
+    "recordingCancelled": {
+      "title": "Recording cancelled",
+      "body": "You can start a new recording."
+    },
+    "videoSaved": {
+      "title": "Video ready",
+      "body": "Tap Analyze to continue."
+    },
+    "videoNoMotion": {
+      "title": "No motion detected",
+      "body": "Record a clearer video of the vehicle crossing the frame."
+    },
+    "videoUnreliable": {
+      "title": "Unreliable measurement",
+      "body": "Keep the camera steady while the vehicle crosses the reference distance. Do not move the phone during analysis."
+    },
+    "videoReadFailed": {
+      "title": "Could not read video",
+      "body": "The file may be corrupt or too short. Record again."
+    },
+    "videoProcessFailed": {
+      "title": "Processing failed",
+      "body": "Video frames could not be processed. Try another clip."
+    },
+    "videoAnalyzeFailed": {
+      "title": "Analysis failed",
+      "body": "An unexpected error occurred. Please try again."
+    }
+  },
+  "validation": {
+    "required": "This field is required",
+    "email": "Enter a valid email",
+    "passwordMin": "Password must be at least 6 characters",
+    "passwordMatch": "Passwords do not match"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "update": "Update",
+    "error": "Error",
+    "errorUnknown": "No further technical details.",
+    "success": "Success",
+    "speedUnit": "km/h",
+    "back": "Back"
+  },
+  "verdict": {
+    "badge": {
+      "danger": "DANGER",
+      "warning": "WARNING",
+      "success": "SAFE"
+    },
+    "high": "HIGH SPEED VIOLATION",
+    "highDesc": "Vehicle exceeded the site limit (50 km/h).",
+    "warn": "SPEED WARNING",
+    "warnDesc": "Vehicle is near the limit.",
+    "safe": "SAFE SPEED",
+    "safeDesc": "Speed meets site safety standards."
+  }
+}

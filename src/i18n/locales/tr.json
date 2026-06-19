@@ -1,0 +1,222 @@
+{
+  "appName": "SiteSpeedGuard",
+  "brandName": "SiteSpeed",
+  "brandSuffix": "Guard",
+  "tabs": { "home": "Ana sayfa", "history": "Kayıtlar", "settings": "Sistem" },
+  "drawer": { "media": "Fotoğraf & Konum", "video": "Video Hız Analizi" },
+  "auth": {
+    "login": "Giriş Yap",
+    "loginHint": "Şantiye hız denetim paneline erişin",
+    "loginSuccess": "Giriş başarılı",
+    "registerHint": "Birkaç bilgiyle hesabınızı oluşturun",
+    "register": "Kayıt Ol",
+    "registerSuccess": "Kayıt tamamlandı",
+    "registerSuccessHint": "Hesabınız oluşturuldu. Şimdi giriş yapabilirsiniz.",
+    "email": "E-posta",
+    "emailPlaceholder": "ornek@sirket.com",
+    "password": "Şifre",
+    "passwordPlaceholder": "En az 6 karakter",
+    "confirmPassword": "Şifre Tekrar",
+    "confirmPasswordPlaceholder": "Şifrenizi tekrar girin",
+    "noAccount": "Hesabınız yok mu?",
+    "hasAccount": "Zaten hesabınız var mı?",
+    "logout": "Çıkış Yap",
+    "badge": "Şantiye hız denetimi"
+  },
+  "home": {
+    "videoScan": "Video ile Tarama",
+    "manual": "Manuel Giriş",
+    "recent": "Son Denetimler",
+    "empty": "Henüz bir kayıt bulunmuyor.",
+    "emptyHint": "Video tarama veya manuel giriş ile ilk ölçümü ekleyin.",
+    "systemActive": "● Sistem Aktif / 2026",
+    "systemActiveLabel": "Sistem aktif · 2026",
+    "openMenu": "Menüyü aç",
+    "welcomeShort": "Şantiye hız denetim paneline hoş geldiniz",
+    "welcomeTitle": "SiteSpeedGuard'a hoş geldiniz",
+    "welcomeMessage": "Video tarama, manuel ölçüm ve geçmiş kayıtları bu panelden yönetebilirsiniz. Menüden fotoğraf ve konum ekranına erişin.",
+    "welcomeDismiss": "Anladım",
+    "totalRecords": "Toplam Kayıt",
+    "avgSpeed": "Ort. Hız km/h",
+    "fillFields": "Lütfen hız ve araç tipi alanlarını doldurun.",
+    "saveFailed": "Veri kaydedilemedi.",
+    "deleteTitle": "Kaydı Sil",
+    "deleteConfirm": "Bu ölçüm kalıcı olarak silinecek. Onaylıyor musunuz?",
+    "deleteFailed": "Kayıt silinemedi.",
+    "editTitle": "Veri Revizyonu",
+    "newTitle": "Yeni Ölçüm Girişi",
+    "speedPlaceholder": "Hız Bilgisi (km/h)",
+    "vehiclePlaceholder": "Araç Tanımı (Örn: Tır)",
+    "save": "Sisteme İşle"
+  },
+  "video": {
+    "title": "Video Hız Analizi",
+    "record": "Video Kaydet",
+    "stop": "Kaydı Durdur",
+    "analyze": "Analiz Et",
+    "analyzing": "Kareler işleniyor…",
+    "analyzingProgress": "Kareler işleniyor… %{{pct}}",
+    "analyzingHint": "Bu sırada telefonu oynatmayın; hareket yanlış hız üretebilir.",
+    "ready": "Video kaydedildi, analiz edebilirsiniz",
+    "hint": "3–5 sn video · referans {{m}} m",
+    "permission": "Kamera izni gerekli"
+  },
+  "result": {
+    "title": "Analiz Raporu",
+    "method": "Yöntem: {{name}}",
+    "meta": "Güven: %{{confidence}} · Geçiş: {{transit}} sn · Referans: {{distance}} m",
+    "metaSub": "Video kare farkı analizi ile tahmini hız hesaplandı.",
+    "noPreview": "Önizleme yok",
+    "unknown": "Bilinmiyor",
+    "lowConfidence": "Düşük güven — sonucu tekrar ölçün."
+  },
+  "map": {
+    "title": "Konum Seç",
+    "pickHint": "Adres arayın veya haritaya dokunarak işaretçiyi taşıyın."
+  },
+  "media": {
+    "screenHint": "Saha fotoğrafı ve şantiye konumu",
+    "photoSection": "Saha fotoğrafı",
+    "photoSectionHint": "Denetim noktası görsel kaydı",
+    "photoInfoTitle": "Fotoğraf durumu",
+    "photoInfoDesc": "Çekilen görsel Firestore ve yerel veritabanında saklanır.",
+    "photoSaved": "Kayıtlı saha fotoğrafı mevcut",
+    "photoEmpty": "Henüz fotoğraf çekilmedi",
+    "locationSection": "Şantiye konumu",
+    "locationSectionHint": "Adres yazın, haritadan seçin veya GPS kullanın",
+    "locationInfoTitle": "Konum bilgisi",
+    "locationInfoDesc": "Seçilen nokta harita önizlemesi olarak kaydedilir.",
+    "locationValue": "Şantiye konumu: {{place}}",
+    "locationEmpty": "Konum henüz belirlenmedi",
+    "locationCoords": "Şantiye koordinatı: {{lat}}, {{lng}}",
+    "mapHint": "Adres arayın, haritadan seçin veya GPS ile konumu belirleyin.",
+    "addressLabel": "Adres veya yer adı",
+    "addressPlaceholder": "Örn. Atatürk Bulvarı 10, Ankara",
+    "addressSearch": "Adresi Bul",
+    "addressRequired": "Lütfen bir adres veya yer adı girin.",
+    "addressNotFound": "Adres bulunamadı. Daha ayrıntılı yazmayı deneyin.",
+    "addressFound": "Adres haritada gösterildi.",
+    "locationSaveWarn": "Konum işaretlendi; tam kayıt için bir kez daha kaydedin.",
+    "mapPick": "Haritadan Seç",
+    "newPhoto": "Yeni Fotoğraf Çek",
+    "updatePhoto": "Fotoğrafı Güncelle",
+    "removePhoto": "Fotoğrafı Kaldır",
+    "removePhotoTitle": "Fotoğraf kaldırılsın mı?",
+    "removePhotoConfirm": "Kayıtlı saha fotoğrafı silinir. Bu işlem geri alınamaz.",
+    "photoRemoved": "Fotoğraf kaldırıldı",
+    "gpsLocation": "GPS Konumu Al",
+    "confirmLocation": "Seçilen konumu onaylayın"
+  },
+  "history": {
+    "title": "İş Güvenliği Arşivi",
+    "count": "{{count}} Kayıt Bulundu"
+  },
+  "settings": {
+    "language": "Dil",
+    "distance": "Referans mesafe (m)",
+    "distanceHint": "Video analizinde aracın geçtiği sabit mesafe (metre).",
+    "aboutTitle": "Hakkında",
+    "aboutText": "Video kareleri arası hareket analizi ile tahmini hız hesaplanır; sonuçlar Firebase ve yerel SQLite veritabanında saklanır.",
+    "localDbCount": "Yerel SQLite: {{count}} ölçüm kaydı (bu cihazda)",
+    "appVersion": "SiteSpeedGuard v{{version}}",
+    "welcome": "Karşılama gösterildi",
+    "langTr": "Türkçe",
+    "langEn": "English"
+  },
+  "permissions": {
+    "cameraTitle": "Kamera izni gerekli",
+    "micTitle": "Mikrofon izni gerekli",
+    "needBoth": "Video kaydı için hem kamera hem mikrofon açık olmalı.",
+    "needMicOnly": "Kamera açık; video için mikrofon iznini de verin.",
+    "expoGoHint": "Expo Go ile test ederken izinler SiteSpeedGuard değil, Expo Go uygulamasına verilir.",
+    "expoGoStepsIos": "Ayarlar → Expo Go → Kamera ve Mikrofon → İzin ver\nSonra aşağıdaki «Durumu yenile»ye dokunun.",
+    "expoGoStepsAndroid": "Ayarlar → Uygulamalar → Expo Go → İzinler → Kamera ve Mikrofon\nSonra «Durumu yenile»ye dokunun.",
+    "allowCamera": "İzinleri iste",
+    "refreshStatus": "Durumu yenile",
+    "openSettings": "Telefon ayarlarını aç"
+  },
+  "errors": {
+    "photoSaveFailed": {
+      "title": "Fotoğraf kaydedilemedi",
+      "body": "Yerel veritabanı veya bulut kaydı tamamlanamadı."
+    },
+    "cameraPermission": {
+      "title": "Kamera izni gerekli",
+      "body": "Expo Go kullanıyorsanız: Ayarlar → Expo Go → Kamera iznini açın."
+    },
+    "microphonePermission": {
+      "title": "Mikrofon izni gerekli",
+      "body": "Video kaydı için mikrofon iznini kontrol edin."
+    },
+    "cameraUnavailable": {
+      "title": "Kamera hazır değil",
+      "body": "Lütfen birkaç saniye bekleyip tekrar deneyin."
+    },
+    "videoRecordFailed": {
+      "title": "Video kaydedilemedi",
+      "body": "Kayıt sırasında bir sorun oluştu. Tekrar deneyin."
+    },
+    "recordingInProgress": {
+      "title": "Kayıt devam ediyor",
+      "body": "Önce mevcut kaydı durdurun."
+    },
+    "recordingCancelled": {
+      "title": "Kayıt iptal edildi",
+      "body": "Yeni bir kayıt başlatabilirsiniz."
+    },
+    "videoSaved": {
+      "title": "Video hazır",
+      "body": "Analiz et butonuna basarak devam edin."
+    },
+    "videoNoMotion": {
+      "title": "Hareket bulunamadı",
+      "body": "Aracın net geçtiği, sabit ve iyi aydınlatılmış bir video çekin."
+    },
+    "videoUnreliable": {
+      "title": "Güvenilir ölçüm yok",
+      "body": "Sabit kamera ile aracın referans mesafeden geçtiğini çekin. Analiz sırasında telefonu oynatmayın."
+    },
+    "videoReadFailed": {
+      "title": "Video okunamadı",
+      "body": "Dosya bozuk veya çok kısa olabilir. Yeniden kaydedin."
+    },
+    "videoProcessFailed": {
+      "title": "İşleme hatası",
+      "body": "Video kareleri işlenemedi. Farklı bir çekim deneyin."
+    },
+    "videoAnalyzeFailed": {
+      "title": "Analiz tamamlanamadı",
+      "body": "Beklenmeyen bir hata oluştu. Tekrar deneyin."
+    }
+  },
+  "validation": {
+    "required": "Bu alan zorunludur",
+    "email": "Geçerli bir e-posta girin",
+    "passwordMin": "Şifre en az 6 karakter olmalı",
+    "passwordMatch": "Şifreler eşleşmiyor"
+  },
+  "common": {
+    "save": "Kaydet",
+    "cancel": "Vazgeç",
+    "delete": "Sil",
+    "update": "Güncelle",
+    "error": "Hata",
+    "errorUnknown": "Ek teknik ayrıntı yok.",
+    "success": "Başarılı",
+    "speedUnit": "km/h",
+    "back": "Geri"
+  },
+  "verdict": {
+    "badge": {
+      "danger": "TEHLİKELİ",
+      "warning": "UYARI",
+      "success": "GÜVENLİ"
+    },
+    "high": "YÜKSEK HIZ İHLALİ",
+    "highDesc": "Araç şantiye içi hız sınırını (50 km/h) aşmıştır.",
+    "warn": "HIZ SINIRI UYARISI",
+    "warnDesc": "Araç sınır değerlerde seyrediyor.",
+    "safe": "GÜVENLİ SÜRÜŞ",
+    "safeDesc": "Hız şantiye güvenlik standartlarına uygundur."
+  }
+}

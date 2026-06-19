@@ -2,26 +2,60 @@
   "expo": {
     "name": "SiteSpeedGuard",
     "slug": "SiteSpeedGuard",
-    "version": "1.0.0",
-    "orientation": "portrait",
+    "version": "2.0.0",
+    "orientation": "default",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#1e272e"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Video hız analizi ve fotoğraf için kamera gerekir.",
+        "NSLocationWhenInUseUsageDescription": "Şantiye konum kaydı için GPS kullanılır.",
+        "NSMicrophoneUsageDescription": "Video kaydı için mikrofon kullanılabilir."
+      }
     },
     "android": {
+      "softwareKeyboardLayoutMode": "resize",
+      "navigationBar": {
+        "backgroundColor": "#1e272e",
+        "barStyle": "light-content"
+      },
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#1e272e",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "RECORD_AUDIO"
+      ]
     },
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Video hız analizi için kamera izni gerekir.",
+          "microphonePermission": "Video kaydı için mikrofon izni gerekir.",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Konum seçimi ve GPS için izin gerekir."
+        }
+      ],
+      "expo-image-picker"
+    ],
     "web": {
       "favicon": "./assets/favicon.png"
     }
