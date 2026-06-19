@@ -21,21 +21,21 @@ SiteSpeedGuard is a field inspection app built to help keep vehicle traffic with
 
 The video analysis engine samples evenly spaced frames from the recorded clip, converts them to grayscale, and computes the pixel-level difference between consecutive frames. By detecting the spike in motion caused by the vehicle passing through frame, it estimates the transit time and divides a predefined reference distance by that time to compute speed in km/h. Each result comes with a confidence score and a reliability flag; videos with insufficient or ambiguous motion are automatically rejected.
 
-🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-Layer                         Technology
+| Layer                     | Technology                                                 |
+| ------------------------- | ---------------------------------------------------------- |
+| Framework                 | React Native + Expo (SDK 54)                               |
+| Navigation                | React Navigation (Stack, Bottom Tabs, Drawer)              |
+| State Management          | Redux Toolkit, Redux Persist                               |
+| Authentication & Database | Firebase Authentication, Firebase Firestore                |
+| Local Storage             | Expo SQLite, AsyncStorage                                  |
+| Media                     | Expo Camera, Expo Video Thumbnails, Expo Image Manipulator |
+| Location                  | Expo Location, React Native Maps                           |
+| Forms                     | React Hook Form, Yup                                       |
+| Localization              | i18next, react-i18next                                     |
+| Other                     | jpeg-js, React Native Reanimated                           |
 
-Framework                     React Native + Expo (SDK 54)
-Navigation                    React Navigation (stack, bottom tabs, drawer)
-State Management              Redux Toolkit, Redux Persist
-Auth & Database               Firebase Authentication, Firebase Firestore
-Local Storage                 Expo SQLite, AsyncStorage
-Media                         Expo Camera, Expo Video Thumbnails, Expo Image
-                              Manipulator
-Location                      Expo Location, React Native Maps
-Forms                         React Hook Form + Yup
-Localization                  i18next / react-i18next
-Other                         jpeg-js (frame analysis), React Native Reanimated
 
 📂 Project Structure
 
@@ -49,21 +49,35 @@ src/
   hooks/          Custom React hooks (auth listener, permissions, responsive layout)
   utils/          Helper functions (speed verdicts, geocoding, resilient storage)
 
-🚀 Getting Started
+## 🚀 Getting Started
 
-# Install dependencies
+### 1. Install Dependencies
+
+```bash
 npm install
+```
 
-# Create your .env file and fill in your Firebase config
+### 2. Create Environment File
+
+```bash
 cp .env.example .env
+```
 
-# Enable Firestore in the Firebase Console and
-# deploy the firestore.rules file
+Fill in your Firebase configuration values.
 
-# Start the app
+### 3. Configure Firebase
+
+* Enable Firestore in Firebase Console
+* Deploy the `firestore.rules` file
+
+### 4. Start the Application
+
+```bash
 npm start
+```
 
-For detailed step-by-step setup instructions, see KURULUM.md.
+For detailed installation instructions, see **KURULUM.md**.
+
 
 🔒 Security
 
