@@ -1,41 +1,82 @@
-# SiteSpeedGuard
+SiteSpeedGuard 🚧📱
 
-Şantiye içi araç hız denetimi için React Native (Expo) mobil uygulaması. YZMSEC306 final projesi rubriğine uygun olarak Firebase Authentication, Firestore, SQLite, Redux Persist, kamera/konum, i18next ve form doğrulama kullanır.
+A React Native (Expo) mobile app for construction-site vehicle speed monitoring, with video-based speed analysis.
 
-## Özellikler
+SiteSpeedGuard is a field inspection app built to help keep vehicle traffic within safe limits on construction sites. Inspectors can generate a speed measurement either by recording a short video of a passing vehicle or by entering data manually. The app estimates speed using frame-difference motion analysis and stores each record together with location and photo evidence.
 
-- **Kimlik doğrulama:** Firebase Auth ile giriş, kayıt ve çıkış
-- **Veri:** Firestore üzerinde kullanıcı bazlı CRUD (`users/{uid}/measurements`) + yerel SQLite yedek/cache
-- **Medya ekranı (Drawer):** Fotoğraf çekme/kırpma, konum (harita/GPS), önizleme görsellerinin Firestore ve SQLite’da saklanması
-- **Video analizi:** Kare farkı ile tahmini hız
-- **Çoklu dil:** Türkçe / İngilizce (i18next + react-native-actions-sheet)
-- **Durum:** Redux + redux-persist (`auth`, `settings`)
-- **Async Storage:** Dil tercihi ve karşılama banner’ı (`@ssg_language`, `@ssg_welcome_shown`)
 
-## Kurulum
+✨ Features
 
-1. Bağımlılıklar: `npm install`
-2. `.env.example` dosyasını `.env` olarak kopyalayın ve Firebase değerlerini doldurun
-3. Firebase Console’da Firestore’u production modda açın ve `firestore.rules` dosyasını deploy edin
-4. `npm start` → Expo Go veya geliştirme build
+🔐 Authentication — Secure sign-in, sign-up, and session handling with Firebase Authentication
+🎥 Video-Based Speed Analysis — Estimates vehicle speed from a recorded video using frame-difference motion analysis, with a confidence score and a safety verdict (safe / warning / high-risk)
+📍 Location & Photo Capture — Take photos with the camera, pick a location on the map or via GPS, and preview captured media
+☁️ Dual-Layer Data Management — Per-user cloud sync with Firestore, backed by a local SQLite cache for offline access
+📊 History & Records — Browse, filter, and inspect all past measurements in detail
+🌍 Multi-Language Support — Turkish / English localization powered by i18next
+🛡️ Security Rules — Firestore Security Rules ensure each user can only access their own data
+💾 Persistent State — Redux Toolkit + Redux Persist keep session and settings stored on the device
 
-## Proje yapısı
 
-```
+🧠 How the Speed Analysis Works
+
+The video analysis engine samples evenly spaced frames from the recorded clip, converts them to grayscale, and computes the pixel-level difference between consecutive frames. By detecting the spike in motion caused by the vehicle passing through frame, it estimates the transit time and divides a predefined reference distance by that time to compute speed in km/h. Each result comes with a confidence score and a reliability flag; videos with insufficient or ambiguous motion are automatically rejected.
+
+🛠️ Tech Stack
+
+Layer                                      Technology
+
+Framework                                  React Native + Expo (SDK 54)
+Navigation                                 React Navigation (stack, bottom tabs, drawer)
+State Management                           Redux Toolkit, Redux Persist
+Auth & Database                            Firebase Authentication, Firebase Firestore
+Local Storage                              Expo SQLite, AsyncStorage
+Media                                      Expo Camera, Expo Video Thumbnails, Expo Image
+                                           Manipulator
+Location                                   Expo Location, React Native Maps
+Forms                                      React Hook Form + Yup
+Localization                               i18next / react-i18next
+Other                                      jpeg-js (frame analysis), React Native Reanimated
+
+📂 Project Structure
+
 src/
-  components/     UI bileşenleri
-  screens/        Ekranlar (auth, home, history, camera/location, …)
-  services/       firestoreService, sqliteDb, measurementService, mediaService
-  store/          Redux slices
-  i18n/locales/   tr.json, en.json
-  constants/      colors, fonts, map (fakülte koordinatları)
-  assets/images/  Uygulama görselleri
-```
+  components/     UI components (cards, buttons, headers, etc.)
+  screens/        App screens (auth, home, history, camera/location, video analysis, settings)
+  services/       Firestore, SQLite, measurement, and video analysis services
+  store/          Redux slices (auth, settings)
+  i18n/locales/   Turkish / English translation files
+  constants/      Colors, fonts, layout, and map constants
+  hooks/          Custom React hooks (auth listener, permissions, responsive layout)
+  utils/          Helper functions (speed verdicts, geocoding, resilient storage)
 
-## Değerlendirme notları
+🚀 Getting Started
 
-- Firestore işlemleri yalnızca Firebase SDK ile yapılır (`src/services/firestoreService.js`).
-- Güvenlik kuralları: yalnızca oturum açmış kullanıcı kendi `users/{userId}/**` verisine erişir.
-- Renkler merkezi: `src/constants/colors.js`
+# Install dependencies
+npm install
 
-Detaylı kurulum için `KURULUM.md` dosyasına bakın.
+# Create your .env file and fill in your Firebase config
+cp .env.example .env
+
+# Enable Firestore in the Firebase Console and
+# deploy the firestore.rules file
+
+# Start the app
+npm start
+
+For detailed step-by-step setup instructions, see KURULUM.md.
+
+🔒 Security
+
+Firestore security rules ensure that each user can only access data under their own users/{userId}/** path. All database operations go through the official Firebase SDK.
+
+👥 Contributors
+
+This project was built by a team:
+dilaydeveci00
+edaakkus
+yusufcengiz00
+
+
+📄 License
+
+This project was developed for educational purposes.
