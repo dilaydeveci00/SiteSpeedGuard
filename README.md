@@ -23,19 +23,19 @@ The video analysis engine samples evenly spaced frames from the recorded clip, c
 
 🛠️ Tech Stack
 
-Layer                                      Technology
+Layer                         Technology
 
-Framework                                  React Native + Expo (SDK 54)
-Navigation                                 React Navigation (stack, bottom tabs, drawer)
-State Management                           Redux Toolkit, Redux Persist
-Auth & Database                            Firebase Authentication, Firebase Firestore
-Local Storage                              Expo SQLite, AsyncStorage
-Media                                      Expo Camera, Expo Video Thumbnails, Expo Image
-                                           Manipulator
-Location                                   Expo Location, React Native Maps
-Forms                                      React Hook Form + Yup
-Localization                               i18next / react-i18next
-Other                                      jpeg-js (frame analysis), React Native Reanimated
+Framework                     React Native + Expo (SDK 54)
+Navigation                    React Navigation (stack, bottom tabs, drawer)
+State Management              Redux Toolkit, Redux Persist
+Auth & Database               Firebase Authentication, Firebase Firestore
+Local Storage                 Expo SQLite, AsyncStorage
+Media                         Expo Camera, Expo Video Thumbnails, Expo Image
+                              Manipulator
+Location                      Expo Location, React Native Maps
+Forms                         React Hook Form + Yup
+Localization                  i18next / react-i18next
+Other                         jpeg-js (frame analysis), React Native Reanimated
 
 📂 Project Structure
 
